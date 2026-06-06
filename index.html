@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Island Ceylon | Sri Lanka Travel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav">
+      <a class="brand" href="#top" aria-label="Island Ceylon home">
+        <span class="brand-mark">SL</span>
+        <span>Island Ceylon</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#destinations">Destinations</a>
+        <a href="#culture">Culture</a>
+        <a href="#planner">Plan</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Pearl of the Indian Ocean</p>
+        <h1>Discover Sri Lanka</h1>
+        <p>
+          Ancient kingdoms, misty tea country, golden beaches, wildlife parks,
+          and food full of fire and fragrance.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#destinations">Explore places</a>
+          <a class="btn secondary" href="#planner">Build a trip</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="Sri Lanka travel highlights">
+        <div>
+          <strong>8</strong>
+          <span>UNESCO sites</span>
+        </div>
+        <div>
+          <strong>26</strong>
+          <span>National parks</span>
+        </div>
+        <div>
+          <strong>1,340 km</strong>
+          <span>Coastline</span>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section intro">
+      <div>
+        <p class="eyebrow">Why visit</p>
+        <h2>A compact island with a thousand moods</h2>
+      </div>
+      <p>
+        In one journey you can ride through tea estates, watch elephants gather
+        near ancient reservoirs, climb sacred rocks, surf warm waves, and finish
+        the day with hoppers, sambol, and Ceylon tea.
+      </p>
+    </section>
+
+    <section class="section destinations" id="destinations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Top regions</p>
+          <h2>Choose your Sri Lanka</h2>
+        </div>
+        <div class="filter-bar" aria-label="Filter destinations">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="coast">Coast</button>
+          <button class="filter-btn" type="button" data-filter="heritage">Heritage</button>
+          <button class="filter-btn" type="button" data-filter="nature">Nature</button>
+        </div>
+      </div>
+
+      <div class="destination-grid">
+        <article class="destination-card" data-category="heritage">
+          <div class="card-art sigiriya"></div>
+          <div>
+            <span>Heritage</span>
+            <h3>Sigiriya</h3>
+            <p>Climb the Lion Rock fortress and look across forests, gardens, and ancient engineering.</p>
+          </div>
+        </article>
+        <article class="destination-card" data-category="nature">
+          <div class="card-art ella"></div>
+          <div>
+            <span>Nature</span>
+            <h3>Ella</h3>
+            <p>Walk tea trails, cross Nine Arches Bridge, and watch clouds move over green valleys.</p>
+          </div>
+        </article>
+        <article class="destination-card" data-category="coast">
+          <div class="card-art galle"></div>
+          <div>
+            <span>Coast</span>
+            <h3>Galle Fort</h3>
+            <p>Explore sea walls, colonial streets, boutique cafes, galleries, and sunset views.</p>
+          </div>
+        </article>
+        <article class="destination-card" data-category="nature">
+          <div class="card-art yala"></div>
+          <div>
+            <span>Nature</span>
+            <h3>Yala</h3>
+            <p>Take a safari through dry-zone wilderness known for leopards, elephants, and birds.</p>
+          </div>
+        </article>
+        <article class="destination-card" data-category="coast">
+          <div class="card-art mirissa"></div>
+          <div>
+            <span>Coast</span>
+            <h3>Mirissa</h3>
+            <p>Swim, surf, watch whales in season, and settle into easy southern beach days.</p>
+          </div>
+        </article>
+        <article class="destination-card" data-category="heritage">
+          <div class="card-art kandy"></div>
+          <div>
+            <span>Heritage</span>
+            <h3>Kandy</h3>
+            <p>Visit the Temple of the Tooth, lake paths, botanical gardens, and Kandyan culture.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="culture-band" id="culture">
+      <div class="section culture">
+        <div>
+          <p class="eyebrow">Culture and flavor</p>
+          <h2>Feel the island through everyday rituals</h2>
+          <p>
+            Sri Lanka is shaped by Buddhist, Hindu, Muslim, and Christian traditions,
+            village markets, temple bells, craft towns, rail journeys, and recipes
+            passed down at family tables.
+          </p>
+        </div>
+        <div class="culture-list">
+          <button type="button" class="culture-item active" data-detail="Try rice and curry with pol sambol, dhal, fried brinjal, and a crisp papadam.">
+            Rice and curry
+          </button>
+          <button type="button" class="culture-item" data-detail="Watch low-country, up-country, and Sabaragamuwa dance traditions during festivals and performances.">
+            Traditional dance
+          </button>
+          <button type="button" class="culture-item" data-detail="Sip black tea in Nuwara Eliya, Haputale, or Ella where cool hills shape the leaves.">
+            Ceylon tea
+          </button>
+          <button type="button" class="culture-item" data-detail="Visit during Vesak, Sinhala and Tamil New Year, Esala Perahera, or Deepavali for color and ceremony.">
+            Festivals
+          </button>
+          <p class="culture-detail" id="cultureDetail">
+            Try rice and curry with pol sambol, dhal, fried brinjal, and a crisp papadam.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section planner" id="planner">
+      <div>
+        <p class="eyebrow">Quick planner</p>
+        <h2>Find a trip style</h2>
+        <p>Select how many days you have and what you enjoy most.</p>
+      </div>
+      <form class="planner-form">
+        <label>
+          Days
+          <input type="number" id="daysInput" min="3" max="21" value="7">
+        </label>
+        <label>
+          Main interest
+          <select id="interestInput">
+            <option value="classic">Classic highlights</option>
+            <option value="beach">Beaches and surfing</option>
+            <option value="wildlife">Wildlife and nature</option>
+            <option value="culture">Culture and heritage</option>
+          </select>
+        </label>
+        <button class="btn primary" type="submit">Suggest route</button>
+      </form>
+      <div class="route-result" id="routeResult" aria-live="polite">
+        Colombo -> Sigiriya -> Kandy -> Ella -> Galle
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div>
+      <a class="brand" href="#top">
+        <span class="brand-mark">SL</span>
+        <span>Island Ceylon</span>
+      </a>
+      <p>Made with HTML, CSS, and JavaScript for a Sri Lanka-based website.</p>
+    </div>
+    <a class="btn secondary" href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

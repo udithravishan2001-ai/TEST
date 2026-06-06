@@ -1,0 +1,534 @@
+:root {
+  --ink: #17211d;
+  --muted: #5b6862;
+  --paper: #fbfaf6;
+  --panel: #ffffff;
+  --line: #dde5de;
+  --green: #0f6b4f;
+  --green-dark: #0a3f32;
+  --teal: #0c8c94;
+  --gold: #f2b84b;
+  --coral: #d95f43;
+  --shadow: 0 18px 48px rgba(15, 36, 31, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.site-header {
+  min-height: 94vh;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(9, 33, 29, 0.82), rgba(9, 33, 29, 0.35) 52%, rgba(9, 33, 29, 0.14)),
+    url("assets/sri-lanka-hero.png") center / cover no-repeat;
+  position: relative;
+}
+
+.nav {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 22px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #10211c;
+  background: var(--gold);
+  font-size: 0.9rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+.nav-links a {
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  margin: 4px auto;
+  background: #fff;
+}
+
+.hero {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  min-height: calc(94vh - 92px);
+  display: grid;
+  align-content: center;
+  gap: 46px;
+  padding: 64px 0 94px;
+}
+
+.hero-copy {
+  max-width: 690px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 18px;
+  font-size: clamp(3.1rem, 9vw, 6.8rem);
+  line-height: 0.95;
+  letter-spacing: 0;
+}
+
+h2 {
+  margin-bottom: 14px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.02;
+  letter-spacing: 0;
+}
+
+h3 {
+  margin-bottom: 10px;
+  font-size: 1.32rem;
+}
+
+.hero-copy p:not(.eyebrow) {
+  max-width: 610px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.18rem;
+  line-height: 1.7;
+}
+
+.hero-actions,
+.filter-bar,
+.planner-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn.primary {
+  color: #17211d;
+  background: var(--gold);
+}
+
+.btn.secondary {
+  color: inherit;
+  border-color: currentColor;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.hero-stats {
+  width: min(680px, 100%);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 8px;
+  background: rgba(11, 38, 33, 0.44);
+  backdrop-filter: blur(14px);
+}
+
+.hero-stats div {
+  padding: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hero-stats div:last-child {
+  border-right: 0;
+}
+
+.hero-stats strong,
+.hero-stats span {
+  display: block;
+}
+
+.hero-stats strong {
+  font-size: 1.8rem;
+}
+
+.hero-stats span {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.9rem;
+}
+
+.section {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 88px 0;
+}
+
+.intro,
+.section-heading,
+.planner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 42px;
+  align-items: start;
+}
+
+.intro > p,
+.culture p,
+.planner p,
+.destination-card p,
+.footer p {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.section-heading {
+  align-items: end;
+  padding-bottom: 28px;
+}
+
+.filter-btn {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--panel);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  color: #fff;
+  border-color: var(--green);
+  background: var(--green);
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.destination-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 8px 24px rgba(19, 44, 38, 0.07);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.destination-card.is-hidden {
+  display: none;
+}
+
+.destination-card > div:last-child {
+  padding: 20px;
+}
+
+.destination-card span {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--coral);
+  font-weight: 800;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.card-art {
+  min-height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+.sigiriya {
+  background: linear-gradient(135deg, rgba(15, 107, 79, 0.2), rgba(217, 95, 67, 0.5)), url("assets/sri-lanka-hero.png") center / cover;
+}
+
+.ella {
+  background: linear-gradient(135deg, rgba(7, 94, 64, 0.72), rgba(242, 184, 75, 0.36)), url("assets/sri-lanka-hero.png") 42% 45% / cover;
+}
+
+.galle {
+  background: linear-gradient(135deg, rgba(12, 140, 148, 0.55), rgba(251, 250, 246, 0.16)), url("assets/sri-lanka-hero.png") 70% 45% / cover;
+}
+
+.yala {
+  background: linear-gradient(135deg, rgba(36, 70, 35, 0.62), rgba(242, 184, 75, 0.42)), url("assets/sri-lanka-hero.png") 58% 58% / cover;
+}
+
+.mirissa {
+  background: linear-gradient(135deg, rgba(12, 140, 148, 0.72), rgba(217, 95, 67, 0.28)), url("assets/sri-lanka-hero.png") 78% 52% / cover;
+}
+
+.kandy {
+  background: linear-gradient(135deg, rgba(10, 63, 50, 0.62), rgba(242, 184, 75, 0.34)), url("assets/sri-lanka-hero.png") 36% 48% / cover;
+}
+
+.culture-band {
+  background: #eef6f1;
+}
+
+.culture {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 46px;
+  align-items: center;
+}
+
+.culture-list {
+  display: grid;
+  gap: 10px;
+}
+
+.culture-item {
+  min-height: 54px;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--panel);
+  text-align: left;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.culture-item.active {
+  color: #fff;
+  border-color: var(--green-dark);
+  background: var(--green-dark);
+}
+
+.culture-detail {
+  min-height: 86px;
+  margin: 10px 0 0;
+  padding: 20px;
+  border-left: 4px solid var(--gold);
+  background: #fff;
+}
+
+.planner {
+  align-items: center;
+}
+
+.planner-form {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 8px 24px rgba(19, 44, 38, 0.07);
+}
+
+.planner-form label {
+  flex: 1 1 180px;
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.planner-form input,
+.planner-form select {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0 12px;
+  color: var(--ink);
+  background: #fff;
+}
+
+.route-result {
+  grid-column: 2;
+  padding: 18px 20px;
+  border-radius: 8px;
+  color: #fff;
+  background: var(--green-dark);
+  font-weight: 800;
+  line-height: 1.55;
+}
+
+.footer {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 34px 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+}
+
+.footer .brand-mark {
+  color: #fff;
+  background: var(--green);
+}
+
+.footer .btn.secondary {
+  color: var(--green-dark);
+  background: transparent;
+}
+
+@media (max-width: 850px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    position: relative;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 78px;
+    right: 0;
+    width: min(270px, calc(100vw - 40px));
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    border-radius: 8px;
+    background: rgba(10, 37, 33, 0.94);
+    z-index: 5;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero-stats,
+  .intro,
+  .section-heading,
+  .culture,
+  .planner {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .route-result {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    min-height: auto;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 58px 0 72px;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-stats div {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .hero-stats div:last-child {
+    border-bottom: 0;
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
